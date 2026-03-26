@@ -1,0 +1,56 @@
+{"level":"INFO","time":"2022-06-25T19:52:43.033+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-06-25T19:52:43.077+0800","caller":"stock_service/main.go:81","msg":"service start..."}
+{"level":"INFO","time":"2022-06-25T19:52:43.078+0800","caller":"stock_service/main.go:107","msg":"Serving gRPC-Gateway on http://0.0.0.0:8091"}
+{"level":"INFO","time":"2022-06-25T19:53:09.025+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-06-25T19:53:09.056+0800","caller":"stock_service/main.go:81","msg":"service start..."}
+{"level":"INFO","time":"2022-06-25T19:53:09.057+0800","caller":"stock_service/main.go:107","msg":"Serving gRPC-Gateway on http://0.0.0.0:8091"}
+{"level":"INFO","time":"2022-06-25T19:53:18.646+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-06-25T19:53:18.681+0800","caller":"stock_service/main.go:81","msg":"service start..."}
+{"level":"INFO","time":"2022-06-25T19:53:18.682+0800","caller":"stock_service/main.go:107","msg":"Serving gRPC-Gateway on http://0.0.0.0:8092"}
+{"level":"INFO","time":"2022-06-25T20:20:41.578+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-06-25T20:20:41.603+0800","caller":"stock_service/main.go:81","msg":"service start..."}
+{"level":"INFO","time":"2022-06-25T20:20:41.604+0800","caller":"stock_service/main.go:107","msg":"Serving gRPC-Gateway on http://0.0.0.0:8092"}
+{"level":"INFO","time":"2022-06-25T20:23:09.900+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-06-25T20:23:09.927+0800","caller":"stock_service/main.go:81","msg":"service start..."}
+{"level":"INFO","time":"2022-06-25T20:23:09.928+0800","caller":"stock_service/main.go:107","msg":"Serving gRPC-Gateway on http://0.0.0.0:8092"}
+{"level":"INFO","time":"2022-06-25T20:27:20.883+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-06-25T20:27:20.909+0800","caller":"stock_service/main.go:81","msg":"service start..."}
+{"level":"INFO","time":"2022-06-25T20:27:20.910+0800","caller":"stock_service/main.go:107","msg":"Serving gRPC-Gateway on http://0.0.0.0:8092"}
+{"level":"INFO","time":"2022-06-25T20:55:03.432+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-06-25T20:55:03.463+0800","caller":"stock_service/main.go:81","msg":"service start..."}
+{"level":"INFO","time":"2022-06-25T20:55:03.464+0800","caller":"stock_service/main.go:107","msg":"Serving gRPC-Gateway on http://0.0.0.0:8092"}
+{"level":"INFO","time":"2022-06-25T20:56:25.371+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-06-25T20:56:25.400+0800","caller":"stock_service/main.go:81","msg":"service start..."}
+{"level":"INFO","time":"2022-06-25T20:56:25.401+0800","caller":"stock_service/main.go:107","msg":"Serving gRPC-Gateway on http://0.0.0.0:8092"}
+{"level":"INFO","time":"2022-06-25T20:59:20.109+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-06-25T20:59:20.137+0800","caller":"stock_service/main.go:81","msg":"service start..."}
+{"level":"INFO","time":"2022-06-25T20:59:20.139+0800","caller":"stock_service/main.go:107","msg":"Serving gRPC-Gateway on http://0.0.0.0:8092"}
+{"level":"INFO","time":"2022-07-02T22:23:01.779+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-02T22:23:01.860+0800","caller":"stock_service/main.go:87","msg":"service start..."}
+{"level":"INFO","time":"2022-07-02T22:23:01.861+0800","caller":"stock_service/main.go:113","msg":"Serving gRPC-Gateway on http://0.0.0.0:8092"}
+{"level":"INFO","time":"2022-07-02T22:25:16.705+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-02T22:25:16.774+0800","caller":"stock_service/main.go:87","msg":"service start..."}
+{"level":"INFO","time":"2022-07-02T22:25:16.775+0800","caller":"stock_service/main.go:113","msg":"Serving gRPC-Gateway on http://0.0.0.0:8092"}
+{"level":"INFO","time":"2022-07-02T22:27:56.005+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-02T22:27:56.052+0800","caller":"stock_service/main.go:87","msg":"service start..."}
+{"level":"INFO","time":"2022-07-02T22:27:56.054+0800","caller":"stock_service/main.go:113","msg":"Serving gRPC-Gateway on http://0.0.0.0:8092"}
+{"level":"INFO","time":"2022-07-02T22:42:30.778+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-02T22:42:30.843+0800","caller":"stock_service/main.go:87","msg":"service start..."}
+{"level":"INFO","time":"2022-07-02T22:42:30.845+0800","caller":"stock_service/main.go:113","msg":"Serving gRPC-Gateway on http://0.0.0.0:8092"}
+{"level":"INFO","time":"2022-07-02T22:43:05.395+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-02T22:43:05.442+0800","caller":"stock_service/main.go:87","msg":"service start..."}
+{"level":"INFO","time":"2022-07-02T22:43:05.443+0800","caller":"stock_service/main.go:113","msg":"Serving gRPC-Gateway on http://0.0.0.0:8092"}
+{"level":"INFO","time":"2022-07-02T22:45:52.789+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-02T22:45:52.847+0800","caller":"stock_service/main.go:87","msg":"service start..."}
+{"level":"INFO","time":"2022-07-02T22:45:52.849+0800","caller":"stock_service/main.go:113","msg":"Serving gRPC-Gateway on http://0.0.0.0:8092"}
+{"level":"INFO","time":"2022-07-03T01:07:57.091+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-03T01:08:51.256+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-03T01:08:51.664+0800","caller":"stock_service/main.go:106","msg":"service start..."}
+{"level":"INFO","time":"2022-07-03T01:08:51.666+0800","caller":"stock_service/main.go:132","msg":"Serving gRPC-Gateway on http://0.0.0.0:8092"}
+{"level":"INFO","time":"2022-11-26T15:43:39.434+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-11-26T15:44:23.755+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-11-26T15:44:24.079+0800","caller":"stock_service/main.go:106","msg":"service start..."}
+{"level":"INFO","time":"2022-11-26T15:44:24.083+0800","caller":"stock_service/main.go:132","msg":"Serving gRPC-Gateway on http://0.0.0.0:8092"}
+{"level":"INFO","time":"2022-11-26T20:56:38.862+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-11-26T20:56:38.982+0800","caller":"stock_service/main.go:106","msg":"service start..."}
+{"level":"INFO","time":"2022-11-26T20:56:38.986+0800","caller":"stock_service/main.go:132","msg":"Serving gRPC-Gateway on http://0.0.0.0:8092"}

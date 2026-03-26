@@ -1,0 +1,7 @@
+make --dry-run --always-make --keep-going --print-directory
+make: Entering directory `/Users/liwenzhou/workspace/videos/自制/路飞Go课程/go/day21/code/goods_service'
+go fmt ./
+go vet ./
+CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -o "goods_srv"
+make: Leaving directory `/Users/liwenzhou/workspace/videos/自制/路飞Go课程/go/day21/code/goods_service'
+ 

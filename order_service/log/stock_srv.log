@@ -1,0 +1,110 @@
+{"level":"INFO","time":"2022-06-25T23:28:51.623+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-06-25T23:28:51.658+0800","caller":"order_service/main.go:79","msg":"service start..."}
+{"level":"INFO","time":"2022-06-25T23:28:51.659+0800","caller":"order_service/main.go:105","msg":"Serving gRPC-Gateway on http://0.0.0.0:8092"}
+{"level":"INFO","time":"2022-06-26T00:02:04.964+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-06-26T00:03:22.836+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-06-26T00:03:22.884+0800","caller":"order_service/main.go:90","msg":"service start..."}
+{"level":"INFO","time":"2022-06-26T00:03:22.885+0800","caller":"order_service/main.go:116","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-07-02T22:09:20.546+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-02T22:09:20.861+0800","caller":"order_service/main.go:93","msg":"service start..."}
+{"level":"INFO","time":"2022-07-02T22:09:20.861+0800","caller":"order_service/main.go:119","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-07-02T22:11:23.910+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-02T22:11:23.969+0800","caller":"order_service/main.go:93","msg":"service start..."}
+{"level":"INFO","time":"2022-07-02T22:11:23.970+0800","caller":"order_service/main.go:119","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"ERROR","time":"2022-07-02T22:20:48.954+0800","caller":"order/order.go:26","msg":"GoodsCli.GetGoodsDetail failed","error":"rpc error: code = Unavailable desc = last connection error: connection error: desc = \"transport: Error while dialing dial tcp: address consul://127.0.0.1:8500/goods_srv: too many colons in address\""}
+{"level":"INFO","time":"2022-07-02T22:29:12.408+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-02T22:29:12.441+0800","caller":"order_service/main.go:93","msg":"service start..."}
+{"level":"INFO","time":"2022-07-02T22:29:12.442+0800","caller":"order_service/main.go:119","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-07-02T22:30:42.234+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-02T22:30:42.280+0800","caller":"order_service/main.go:93","msg":"service start..."}
+{"level":"INFO","time":"2022-07-02T22:30:42.280+0800","caller":"order_service/main.go:119","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"ERROR","time":"2022-07-02T22:31:00.268+0800","caller":"order/order.go:26","msg":"GoodsCli.GetGoodsDetail failed","error":"rpc error: code = Unavailable desc = last connection error: connection error: desc = \"transport: Error while dialing dial tcp: address consul://127.0.0.1:8500/goods_srv: too many colons in address\""}
+{"level":"INFO","time":"2022-07-02T22:34:59.162+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-02T22:34:59.211+0800","caller":"order_service/main.go:93","msg":"service start..."}
+{"level":"INFO","time":"2022-07-02T22:34:59.211+0800","caller":"order_service/main.go:119","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"ERROR","time":"2022-07-02T22:35:10.474+0800","caller":"order/order.go:26","msg":"GoodsCli.GetGoodsDetail failed","error":"rpc error: code = Unavailable desc = last connection error: connection error: desc = \"transport: Error while dialing dial tcp: address consul://192.168.1.11:8500/goods_srv: too many colons in address\""}
+{"level":"INFO","time":"2022-07-02T22:37:18.286+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-02T22:37:18.350+0800","caller":"order_service/main.go:93","msg":"service start..."}
+{"level":"INFO","time":"2022-07-02T22:37:18.351+0800","caller":"order_service/main.go:119","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"ERROR","time":"2022-07-02T22:37:23.273+0800","caller":"order/order.go:37","msg":"StockCli.ReduceStock failed","error":"rpc error: code = Unimplemented desc = unknown service proto.stock"}
+{"level":"ERROR","time":"2022-07-02T22:43:22.602+0800","caller":"order/order.go:37","msg":"StockCli.ReduceStock failed","error":"rpc error: code = Unimplemented desc = unknown service proto.stock"}
+{"level":"INFO","time":"2022-07-02T22:47:13.499+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-02T22:47:13.566+0800","caller":"order_service/main.go:93","msg":"service start..."}
+{"level":"INFO","time":"2022-07-02T22:47:13.567+0800","caller":"order_service/main.go:119","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-07-02T22:49:22.334+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-02T22:49:22.414+0800","caller":"order_service/main.go:93","msg":"service start..."}
+{"level":"INFO","time":"2022-07-02T22:49:22.416+0800","caller":"order_service/main.go:119","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-07-02T22:50:40.002+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-02T22:50:40.052+0800","caller":"order_service/main.go:93","msg":"service start..."}
+{"level":"INFO","time":"2022-07-02T22:50:40.054+0800","caller":"order_service/main.go:119","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-07-02T22:51:18.601+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-02T22:51:18.642+0800","caller":"order_service/main.go:93","msg":"service start..."}
+{"level":"INFO","time":"2022-07-02T22:51:18.643+0800","caller":"order_service/main.go:119","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-07-02T23:12:15.986+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-02T23:12:16.061+0800","caller":"order_service/main.go:100","msg":"service start..."}
+{"level":"INFO","time":"2022-07-02T23:12:16.062+0800","caller":"order_service/main.go:126","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-07-03T00:00:59.806+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-03T00:00:59.846+0800","caller":"order_service/main.go:100","msg":"service start..."}
+{"level":"INFO","time":"2022-07-03T00:00:59.848+0800","caller":"order_service/main.go:126","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-07-03T00:59:59.633+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-03T00:59:59.733+0800","caller":"order_service/main.go:100","msg":"service start..."}
+{"level":"INFO","time":"2022-07-03T00:59:59.735+0800","caller":"order_service/main.go:126","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-07-03T01:04:13.489+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-03T01:04:13.548+0800","caller":"order_service/main.go:100","msg":"service start..."}
+{"level":"INFO","time":"2022-07-03T01:04:13.549+0800","caller":"order_service/main.go:126","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-07-03T01:10:10.136+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-03T01:10:10.203+0800","caller":"order_service/main.go:100","msg":"service start..."}
+{"level":"INFO","time":"2022-07-03T01:10:10.204+0800","caller":"order_service/main.go:126","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-07-03T01:51:33.970+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-03T01:52:01.437+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-03T01:52:01.825+0800","caller":"order_service/main.go:117","msg":"service start..."}
+{"level":"INFO","time":"2022-07-03T01:52:01.825+0800","caller":"order_service/main.go:143","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-07-03T18:45:30.691+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-03T18:45:31.183+0800","caller":"order_service/main.go:117","msg":"service start..."}
+{"level":"INFO","time":"2022-07-03T18:45:31.184+0800","caller":"order_service/main.go:143","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-07-03T18:49:23.913+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-03T18:49:24.216+0800","caller":"order_service/main.go:117","msg":"service start..."}
+{"level":"INFO","time":"2022-07-03T18:49:24.216+0800","caller":"order_service/main.go:143","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-07-03T18:50:35.169+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-03T18:50:35.562+0800","caller":"order_service/main.go:117","msg":"service start..."}
+{"level":"INFO","time":"2022-07-03T18:50:35.563+0800","caller":"order_service/main.go:143","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"ERROR","time":"2022-07-03T18:50:46.637+0800","caller":"order/order.go:172","msg":"SendMessageInTransaction failed","error":"producer not started","errorVerbose":"producer not started\ngithub.com/apache/rocketmq-client-go/v2/producer.init\n\t/Users/liwenzhou/workspace/learngo/pkg/mod/github.com/apache/rocketmq-client-go/v2@v2.1.0/producer/producer.go:41\nruntime.doInit\n\t/usr/local/go/src/runtime/proc.go:6222\nruntime.doInit\n\t/usr/local/go/src/runtime/proc.go:6199\nruntime.doInit\n\t/usr/local/go/src/runtime/proc.go:6199\nruntime.doInit\n\t/usr/local/go/src/runtime/proc.go:6199\nruntime.main\n\t/usr/local/go/src/runtime/proc.go:233\nruntime.goexit\n\t/usr/local/go/src/runtime/asm_amd64.s:1571"}
+{"level":"INFO","time":"2022-07-03T18:51:32.166+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-07-03T18:51:32.650+0800","caller":"order_service/main.go:117","msg":"service start..."}
+{"level":"INFO","time":"2022-07-03T18:51:32.650+0800","caller":"order_service/main.go:143","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-11-26T15:47:49.169+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-11-26T15:48:14.287+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-11-26T15:48:14.450+0800","caller":"order_service/main.go:117","msg":"service start..."}
+{"level":"INFO","time":"2022-11-26T15:48:14.452+0800","caller":"order_service/main.go:143","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"ERROR","time":"2022-11-26T17:15:02.721+0800","caller":"order/order.go:54","msg":"GoodsCli.GetGoodsDetail failed","error":"rpc error: code = Unavailable desc = last resolver error: produced zero addresses"}
+{"level":"INFO","time":"2022-11-26T17:16:57.418+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-11-26T17:16:57.555+0800","caller":"order_service/main.go:117","msg":"service start..."}
+{"level":"INFO","time":"2022-11-26T17:16:57.556+0800","caller":"order_service/main.go:143","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-11-26T17:20:02.397+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-11-26T17:20:02.521+0800","caller":"order_service/main.go:117","msg":"service start..."}
+{"level":"INFO","time":"2022-11-26T17:20:02.522+0800","caller":"order_service/main.go:143","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"ERROR","time":"2022-11-26T17:26:06.546+0800","caller":"order/order.go:54","msg":"GoodsCli.GetGoodsDetail failed","error":"rpc error: code = Unavailable desc = last resolver error: produced zero addresses"}
+{"level":"ERROR","time":"2022-11-26T17:26:06.546+0800","caller":"handler/order.go:41","msg":"order.Create failed","error":"rpc error: code = Internal desc = rpc error: code = Unavailable desc = last resolver error: produced zero addresses"}
+{"level":"INFO","time":"2022-11-26T17:46:47.628+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-11-26T17:46:47.774+0800","caller":"order_service/main.go:117","msg":"service start..."}
+{"level":"INFO","time":"2022-11-26T17:46:47.775+0800","caller":"order_service/main.go:143","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-11-26T17:47:33.626+0800","caller":"order/order.go:177","msg":"p.SendMessageInTransaction success","res":"SendResult [sendStatus=0, msgIds=C0A8010B618E0000000084905b080001, offsetMsgId=C0A8010B00002A9F0000000000000A4A, queueOffset=4, messageQueue=MessageQueue [topic=xx_stock_rollback, brokerName=broker-a, queueId=1]]"}
+{"level":"INFO","time":"2022-11-26T17:49:13.698+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-11-26T17:49:13.811+0800","caller":"order_service/main.go:117","msg":"service start..."}
+{"level":"INFO","time":"2022-11-26T17:49:13.811+0800","caller":"order_service/main.go:143","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-11-26T17:49:23.090+0800","caller":"order/order.go:177","msg":"p.SendMessageInTransaction success","res":"SendResult [sendStatus=0, msgIds=C0A8010B62C500000000849208b80001, offsetMsgId=C0A8010B00002A9F0000000000000E97, queueOffset=5, messageQueue=MessageQueue [topic=xx_stock_rollback, brokerName=broker-a, queueId=1]]"}
+{"level":"INFO","time":"2022-11-26T17:52:51.950+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-11-26T17:52:52.074+0800","caller":"order_service/main.go:117","msg":"service start..."}
+{"level":"INFO","time":"2022-11-26T17:52:52.074+0800","caller":"order_service/main.go:143","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-11-26T17:52:55.813+0800","caller":"order/order.go:177","msg":"p.SendMessageInTransaction success","res":"SendResult [sendStatus=0, msgIds=C0A8010B654A00000000849544d80001, offsetMsgId=C0A8010B00002A9F00000000000012E4, queueOffset=6, messageQueue=MessageQueue [topic=xx_stock_rollback, brokerName=broker-a, queueId=1]]"}
+{"level":"INFO","time":"2022-11-26T17:54:44.230+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-11-26T17:54:44.382+0800","caller":"order_service/main.go:117","msg":"service start..."}
+{"level":"INFO","time":"2022-11-26T17:54:44.383+0800","caller":"order_service/main.go:143","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-11-26T17:54:55.460+0800","caller":"order/order.go:177","msg":"p.SendMessageInTransaction success","res":"SendResult [sendStatus=0, msgIds=C0A8010B66A900000000849719980001, offsetMsgId=C0A8010B00002A9F0000000000001731, queueOffset=7, messageQueue=MessageQueue [topic=xx_stock_rollback, brokerName=broker-a, queueId=1]]"}
+{"level":"INFO","time":"2022-11-26T17:55:45.976+0800","caller":"order/order.go:177","msg":"p.SendMessageInTransaction success","res":"SendResult [sendStatus=0, msgIds=C0A8010B66A9000000008497dce80004, offsetMsgId=C0A8010B00002A9F0000000000001B7E, queueOffset=8, messageQueue=MessageQueue [topic=xx_stock_rollback, brokerName=broker-a, queueId=1]]"}
+{"level":"INFO","time":"2022-11-26T20:56:02.608+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-11-26T20:56:02.746+0800","caller":"order_service/main.go:117","msg":"service start..."}
+{"level":"INFO","time":"2022-11-26T20:56:02.749+0800","caller":"order_service/main.go:143","msg":"Serving gRPC-Gateway on http://0.0.0.0:8093"}
+{"level":"INFO","time":"2022-11-26T21:05:45.416+0800","caller":"order/order.go:177","msg":"p.SendMessageInTransaction success","res":"SendResult [sendStatus=0, msgIds=C0A8010B8F60000000008545d0280001, offsetMsgId=C0A8010B00002A9F0000000000001F04, queueOffset=9, messageQueue=MessageQueue [topic=xx_stock_rollback, brokerName=broker-a, queueId=1]]"}
+{"level":"INFO","time":"2022-11-26T21:06:54.090+0800","caller":"order/order.go:177","msg":"p.SendMessageInTransaction success","res":"SendResult [sendStatus=0, msgIds=C0A8010B8F60000000008546ddb00004, offsetMsgId=C0A8010B00002A9F0000000000002351, queueOffset=10, messageQueue=MessageQueue [topic=xx_stock_rollback, brokerName=broker-a, queueId=1]]"}
+{"level":"INFO","time":"2022-11-26T21:07:53.288+0800","caller":"order/order.go:177","msg":"p.SendMessageInTransaction success","res":"SendResult [sendStatus=0, msgIds=C0A8010B8F60000000008547c4280007, offsetMsgId=C0A8010B00002A9F000000000000279F, queueOffset=11, messageQueue=MessageQueue [topic=xx_stock_rollback, brokerName=broker-a, queueId=1]]"}

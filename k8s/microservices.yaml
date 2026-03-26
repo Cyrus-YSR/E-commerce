@@ -1,0 +1,277 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: goods-config
+data:
+  config.yaml: |
+    name: "goods_srv"
+    mode: "dev"
+    ip: "__POD_IP__"
+    port: 8381
+    version: "v0.0.1"
+    start_time: "2022-06-01"
+    machine_id: 1
+    log:
+      level: "debug"
+      filename: "goods_srv.log"
+      max_size: 200
+      max_age: 30
+      max_backups: 7
+    mysql:
+      host: "mysql"
+      port: 3306
+      user: "root"
+      password: "root1234"
+      dbname: "db2"
+      max_open_conns: 100
+      max_idle_conns: 10
+    redis:
+      host: "redis"
+      port: 6379
+      password: ""
+      db: 0
+      pool_size: 100
+    consul:
+      addr: "consul:8500"
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: stock-config
+data:
+  config.yaml: |
+    name: "stock_srv"
+    mode: "dev"
+    ip: "__POD_IP__"
+    port: 8382
+    version: "v0.0.1"
+    start_time: "2022-06-01"
+    machine_id: 2
+    log:
+      level: "debug"
+      filename: "stock_srv.log"
+      max_size: 200
+      max_age: 30
+      max_backups: 7
+    mysql:
+      host: "mysql"
+      port: 3306
+      user: "root"
+      password: "root1234"
+      dbname: "db2"
+      max_open_conns: 100
+      max_idle_conns: 10
+    redis:
+      host: "redis"
+      port: 6379
+      password: ""
+      db: 0
+      pool_size: 100
+    consul:
+      addr: "consul:8500"
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: order-config
+data:
+  config.yaml: |
+    name: "order_srv"
+    mode: "dev"
+    ip: "__POD_IP__"
+    port: 8383
+    version: "v0.0.1"
+    start_time: "2022-06-01"
+    machine_id: 3
+    log:
+      level: "debug"
+      filename: "order_srv.log"
+      max_size: 200
+      max_age: 30
+      max_backups: 7
+    mysql:
+      host: "mysql"
+      port: 3306
+      user: "root"
+      password: "root1234"
+      dbname: "db2"
+      max_open_conns: 100
+      max_idle_conns: 10
+    redis:
+      host: "redis"
+      port: 6379
+      password: ""
+      db: 0
+      pool_size: 100
+    consul:
+      addr: "consul:8500"
+    goods_service:
+      name: goods_srv
+    stock_service:
+      name: stock_srv
+    rocketmq:
+      addr: rocketmq:9876
+      group_id: order_srv
+      topic:
+        pay_timeout: xx_order_timeout
+        stock_rollback: xx_stock_rollback
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: goods-srv
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: goods-srv
+  template:
+    metadata:
+      labels:
+        app: goods-srv
+    spec:
+      containers:
+        - name: goods-srv
+          image: your-registry/goods-srv:latest
+          imagePullPolicy: IfNotPresent
+          env:
+            - name: POD_IP
+              valueFrom:
+                fieldRef:
+                  fieldPath: status.podIP
+          command: ["/bin/sh","-c"]
+          args:
+            - sed "s/__POD_IP__/${POD_IP}/g" /app/conf/config.yaml > /tmp/config.yaml && /app/goods_srv -conf /tmp/config.yaml
+          ports:
+            - name: grpc
+              containerPort: 8381
+            - name: gateway
+              containerPort: 8091
+          volumeMounts:
+            - name: config
+              mountPath: /app/conf/config.yaml
+              subPath: config.yaml
+      volumes:
+        - name: config
+          configMap:
+            name: goods-config
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: stock-srv
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: stock-srv
+  template:
+    metadata:
+      labels:
+        app: stock-srv
+    spec:
+      containers:
+        - name: stock-srv
+          image: your-registry/stock-srv:latest
+          imagePullPolicy: IfNotPresent
+          env:
+            - name: POD_IP
+              valueFrom:
+                fieldRef:
+                  fieldPath: status.podIP
+          command: ["/bin/sh","-c"]
+          args:
+            - sed "s/__POD_IP__/${POD_IP}/g" /app/conf/config.yaml > /tmp/config.yaml && /app/stock_srv -conf /tmp/config.yaml
+          ports:
+            - name: grpc
+              containerPort: 8382
+          volumeMounts:
+            - name: config
+              mountPath: /app/conf/config.yaml
+              subPath: config.yaml
+      volumes:
+        - name: config
+          configMap:
+            name: stock-config
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: order-srv
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: order-srv
+  template:
+    metadata:
+      labels:
+        app: order-srv
+    spec:
+      containers:
+        - name: order-srv
+          image: your-registry/order-srv:latest
+          imagePullPolicy: IfNotPresent
+          env:
+            - name: POD_IP
+              valueFrom:
+                fieldRef:
+                  fieldPath: status.podIP
+          command: ["/bin/sh","-c"]
+          args:
+            - sed "s/__POD_IP__/${POD_IP}/g" /app/conf/config.yaml > /tmp/config.yaml && /app/order_srv -conf /tmp/config.yaml
+          ports:
+            - name: grpc
+              containerPort: 8383
+            - name: gateway
+              containerPort: 8093
+          volumeMounts:
+            - name: config
+              mountPath: /app/conf/config.yaml
+              subPath: config.yaml
+      volumes:
+        - name: config
+          configMap:
+            name: order-config
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: goods-svc
+spec:
+  selector:
+    app: goods-srv
+  ports:
+    - name: grpc
+      port: 8381
+      targetPort: grpc
+    - name: gateway
+      port: 8091
+      targetPort: gateway
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: stock-svc
+spec:
+  selector:
+    app: stock-srv
+  ports:
+    - name: grpc
+      port: 8382
+      targetPort: grpc
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: order-svc
+spec:
+  selector:
+    app: order-srv
+  ports:
+    - name: grpc
+      port: 8383
+      targetPort: grpc
+    - name: gateway
+      port: 8093
+      targetPort: gateway

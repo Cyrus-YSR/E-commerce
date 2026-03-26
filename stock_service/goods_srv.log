@@ -1,0 +1,17 @@
+{"level":"INFO","time":"2022-06-19T18:13:59.957+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-06-19T18:13:59.985+0800","caller":"stock_service/main.go:71","msg":"service start..."}
+{"level":"INFO","time":"2022-06-19T18:44:19.437+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-06-19T18:44:19.464+0800","caller":"stock_service/main.go:76","msg":"service start..."}
+{"level":"INFO","time":"2022-06-19T18:44:19.465+0800","caller":"stock_service/main.go:102","msg":"Serving gRPC-Gateway on http://0.0.0.0:8091"}
+{"level":"INFO","time":"2022-06-19T18:44:31.613+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-06-19T18:44:31.637+0800","caller":"stock_service/main.go:76","msg":"service start..."}
+{"level":"INFO","time":"2022-06-19T18:44:31.638+0800","caller":"stock_service/main.go:102","msg":"Serving gRPC-Gateway on http://0.0.0.0:8091"}
+{"level":"INFO","time":"2022-06-19T18:50:57.374+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-06-19T18:50:57.404+0800","caller":"stock_service/main.go:76","msg":"service start..."}
+{"level":"INFO","time":"2022-06-19T18:50:57.405+0800","caller":"stock_service/main.go:102","msg":"Serving gRPC-Gateway on http://0.0.0.0:8091"}
+{"level":"INFO","time":"2022-06-20T23:32:23.366+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-06-20T23:32:23.423+0800","caller":"stock_service/main.go:76","msg":"service start..."}
+{"level":"INFO","time":"2022-06-20T23:32:23.424+0800","caller":"stock_service/main.go:102","msg":"Serving gRPC-Gateway on http://0.0.0.0:8091"}
+{"level":"INFO","time":"2022-06-25T16:57:05.739+0800","caller":"logger/logger.go:42","msg":"init logger success"}
+{"level":"INFO","time":"2022-06-25T16:57:05.781+0800","caller":"stock_service/main.go:76","msg":"service start..."}
+{"level":"INFO","time":"2022-06-25T16:57:05.783+0800","caller":"stock_service/main.go:102","msg":"Serving gRPC-Gateway on http://0.0.0.0:8091"}
